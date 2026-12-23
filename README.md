@@ -1,6 +1,6 @@
 # Retenção de clientes de cartão
 
-> Projeto em planejamento e desenvolvimento. Ainda não há modelo treinado, resultados ou dashboard implementado.
+> Projeto em planejamento e desenvolvimento.
 
 ## Problema
 Apoiar uma equipe de retenção com capacidade limitada a priorizar clientes de cartão para análise humana e possível contato personalizado. O sistema não envia mensagens nem toma decisões automaticamente.
